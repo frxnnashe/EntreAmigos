@@ -110,7 +110,8 @@ export default function Navbar({
               </div>
 
               <div className="flex justify-center my-4">
-                <PaymentInfo />
+                {/* Pasamos cartItems y onClearCart al componente PaymentInfo */}
+                <PaymentInfo cartItems={cartItems} onClearCart={onClearCart} />
               </div>
 
               <button
